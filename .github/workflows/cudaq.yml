@@ -27,7 +27,7 @@ jobs:
         with:
           repository: cq-lib/cqlib-tianyan
           path: .ci-deps/cqlib-tianyan
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
