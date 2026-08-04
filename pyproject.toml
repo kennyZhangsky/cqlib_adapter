@@ -43,12 +43,12 @@ dependencies = [
 [project.optional-dependencies]
 qiskit = ["qiskit>=2.5,<3"]
 cirq = ["cirq-core>=1.7,<2"]
-pennylane = ["pennylane>=0.45,<0.46"]
+pennylane = ["pennylane>=0.45.1,<0.46"]
 cudaq = ["cudaq>=0.15,<0.16; platform_system != 'Windows'"]
 all = [
     "qiskit>=2.5,<3",
     "cirq-core>=1.7,<2",
-    "pennylane>=0.45,<0.46",
+    "pennylane>=0.45.1,<0.46",
     "cudaq>=0.15,<0.16; platform_system != 'Windows'",
 ]
 dev = [
