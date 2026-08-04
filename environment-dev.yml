@@ -5,8 +5,9 @@ dependencies:
   - python=3.11
   - pip>=24
   - maturin>=1.11,<2
+  - rust>=1.85
   - numpy>=2.1
-  - build>=1.2
+  - python-build>=1.2
   - hypothesis>=6.100
   - mypy>=1.15
   - pre-commit>=4
